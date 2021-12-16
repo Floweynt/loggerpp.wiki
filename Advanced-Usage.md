@@ -19,3 +19,5 @@ will print
 ```
 [INFO] [MyLogger]: potatoes
 ```
+# Logging Streams
+You can create an output stream by passing in level and the name of the underlying `logger_ref`. From there, you can (optionally) replace the `std::cout` streambuf with the streambuf of the logging stream. Be careful to do this after you add your transports, as the `cout_transport` takes a reference to the `std::cout` buf.
